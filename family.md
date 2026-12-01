@@ -25,14 +25,14 @@ its content, its values or its status.
 | Repo | Is | Relationship to ankka |
 |---|---|---|
 | ankka | the platform | root of the family |
-| satisfactory | an ankka application, separate product | constraint solving as a service; first real downstream user of the docs tool, marketplace and deploy story |
+| ankka-satisfaction | an ankka application, separate product `satisfactory` | constraint solving as a service; first real downstream user of the docs tool, marketplace and deploy story |
 | ankka-flow | a layer beside ankka | streaming pipelines of engine streamlets, Pekko Streams and Apache Flink, over the Kafka topics ankka services publish; reads a project's declared topics as a machine; not a dependency in either direction |
 | cloudflow | ancestor of ankka-flow | maintained fork on the same Pekko line; frozen for its existing consumers |
 | ankka-reasoning | an ankka application, first feature built | a reasoning graph whose records are ankka entities, published as graph deltas for the merge sink |
 | ankka-contrib | integrations on ankka's SDK | reusable pieces that are not the platform's, one module per integration; first the Neo4j graph store and sink image |
 | ankka-papercast | an ankka application, a demonstration | a podcast of the scientific literature, built on camera in the first long-form video; `main` is the recording's starting point |
 | ankka-predictions | two libraries on ankka-core | a prediction market's exchange and markets domains and their components, composed by a private module owned by another company; the first family library whose consumer is outside the family |
-| ankka-bus | an ankka application, a demonstration | a bus service whose routes follow the trips people ask for, planned by satisfactory; the reason for satisfactory's `dial-a-ride` model |
+| ankka-bus | an ankka application, a demonstration | a bus service whose routes follow the trips people ask for, planned by satisfactory; the reason for ankka-satisfaction's `dial-a-ride` model |
 
 The control plane inside `ankka` is itself an ankka application. The operator deliberately is not.
 
@@ -45,19 +45,19 @@ one owned by another company. Their names, pins and status are in the private br
 
 | Consumer | Consumes from | What | Pinned at | Mechanism |
 |---|---|---|---|---|
-| satisfactory | ankka | `ankka-{sdk,runtime,http,agent,testkit}` | 0.7.1+28 local snapshot | `V.ankka` in project/Dependencies.scala; waits for feature 014, which v0.8.0 already carries |
-| satisfactory | ankka | docs tool `ankka-docs` | branch `shared-docs-tool` | git dependency in tools/docs/pyproject.toml |
+| ankka-satisfaction | ankka | `ankka-{sdk,runtime,http,agent,testkit}` | 0.7.1+28 local snapshot | `V.ankka` in project/Dependencies.scala; waits for feature 014, which v0.8.0 already carries |
+| ankka-satisfaction | ankka | docs tool `ankka-docs` | branch `shared-docs-tool` | git dependency in tools/docs/pyproject.toml |
 | ankka-flow | ankka | docs tool `ankka-docs` | tag `v0.18.0` | git dependency in tools/docs/pyproject.toml |
 | ankka-reasoning | ankka | docs tool `ankka-docs` | branch `main` | git dependency in tools/docs/pyproject.toml |
-| satisfactory, ankka-flow, ankka-reasoning | ankka-marketplace | one plugin directory each | n/a | release job pushes `plugins/<project>/` |
+| ankka-satisfaction, ankka-flow, ankka-reasoning | ankka-marketplace | one plugin directory each | n/a | release job pushes `plugins/<project>/` |
 | ankka-reasoning | ankka, ankka-contrib | SDK and runtime; the Neo4j graph sink image | ankka 0.12.0; sink image 0.1.0 | `V.ankka` and `sinkImage` in `project/Dependencies.scala`; moved from ankka-flow's merge sink 2026-10-18, pins nothing of ankka-flow |
 | ankka-contrib | ankka | `ankka-sdk` and the graph sink module | 0.11.0 | Maven Central; released on its own cadence against a published ankka |
 | ankka-papercast | ankka | `ankka-{sdk,runtime,http,agent,testkit}` from the template; the spec-kit extensions | 0.14.2 | `ankkaVersion` in build.sbt and `runtime` in service.json; Maven Central |
 | ankka-predictions | ankka | `ankka-core` for the domains; the SDK and testkit for the components | 0.18.0 (v0.3.0, 2026-11-19) | `V.ankka` in `project/Dependencies.scala`, Maven Central |
 | ankka-bus | ankka | `ankka-{sdk,runtime,http,testkit}` from the template; the spec-kit extensions | 0.18.0 | `ankkaVersion` in build.sbt and `runtime` in service.json; Maven Central |
-| ankka-bus | satisfactory | `satisfactory-client`; a `dial-a-ride` model in its catalog | not yet; the model does not exist | waits on a satisfactory release on a current ankka |
+| ankka-bus | ankka-satisfaction | `satisfactory-client`; a `dial-a-ride` model in its catalog | not yet; the model does not exist | waits on an ankka-satisfaction release on a current ankka |
 
-One pin is out of policy today: satisfactory on a snapshot and a branch. See `roadmap.md`. The
+One pin is out of policy today: ankka-satisfaction on a snapshot and a branch. See `roadmap.md`. The
 private members' pins, including the installation tag and the hosted product's version, are in the
 private brain's chain table.
 

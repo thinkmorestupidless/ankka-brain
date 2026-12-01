@@ -8,7 +8,7 @@ The private repositories have the same board in `ankka-brain-private/repos/READM
 | [ankka](ankka.md) | the platform | released, active daily | v0.19.0 (2026-11-29) | n/a | 2026-11-29 | public |
 | [ankka-flow](ankka-flow.md) | streaming pipelines of engine streamlets (Pekko Streams, Flink) | released; version two (feature 009) released | v0.6.0 (2026-11-24) | none (runs beside) | 2026-11-24 | public |
 | [cloudflow](cloudflow.md) | Cloudflow fork | maintenance, frozen | v0.1.0 (Akka line) | none | 2026-09-20 | public |
-| [ankka-satisfaction](satisfactory.md) | constraint solving on ankka (product `satisfactory`) | released | v0.1.0 (2026-09-29) | 0.7.1 snapshot | 2026-09-29 | public |
+| [ankka-satisfaction](ankka-satisfaction.md) | constraint solving on ankka (product `satisfactory`) | released | v0.1.0 (2026-09-29) | 0.7.1 snapshot | 2026-09-29 | public |
 | [ankka-reasoning](ankka-reasoning.md) | reasoning graph on ankka | released | 0.1.1 | ankka 0.12.0; ankka-contrib sink image 0.1.0 | 2026-10-22 | public |
 | [ankka-contrib](ankka-contrib.md) | integrations on ankka's SDK | released | v0.1.0 (2026-10-08) | 0.11.0 | 2026-10-08 | public |
 | [ankka-papercast](ankka-papercast.md) | a podcast of the scientific literature, built on camera for the videos | designing, spec 001 written | unreleased | 0.14.2 | 2026-10-30 | public by decision; private until made public |
@@ -25,7 +25,7 @@ Owned by the family but produced from `ankka` by subtree push on release; never 
 |---|---|
 | `thinkmorestupidless/ankka.g8` | `ankka/ankka.g8` |
 | `thinkmorestupidless/ankka-action` | `ankka/action` |
-| `thinkmorestupidless/ankka-marketplace` | `ankka/marketplace`, plus `plugins/<project>/` pushed by satisfactory, ankka-flow and ankka-reasoning releases |
+| `thinkmorestupidless/ankka-marketplace` | `ankka/marketplace`, plus `plugins/<project>/` pushed by ankka-satisfaction, ankka-flow and ankka-reasoning releases |
 | `thinkmorestupidless/homebrew-tap` | `ankka/homebrew` |
 
 ## Stage legend

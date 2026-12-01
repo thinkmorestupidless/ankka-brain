@@ -8,7 +8,7 @@ each answer is a promise (a pickup window and a latest arrival) that no later pl
 ## Why it exists
 It demonstrates ankka and satisfactory together on a problem anyone understands: rural buses. ankka
 holds the trips, the promises and the durable planning rounds; satisfactory finds each plan. It is
-the first public consumer of satisfactory and the reason for its third model, `dial-a-ride`. It runs simulated days over a real area (Lanchester and the
+the first public consumer of satisfactory and the reason for ankka-satisfaction's third model, `dial-a-ride`. It runs simulated days over a real area (Lanchester and the
 villages around it) and sets them beside the published timetable, measure by measure, including
 where the timetable wins.
 
@@ -27,8 +27,8 @@ where the timetable wins.
 ## Depends on / depended on by
 - ankka 0.18.0: `ankkaVersion` in `build.sbt` and `runtime` in `service.json`, moved together;
   Maven Central. The spec-kit extensions are copied from ankka at the same version.
-- satisfactory: not yet pinned. Spec 001 waits on a `dial-a-ride` model in satisfactory's catalog and
-  a satisfactory release on a current ankka (`notes/satisfactory-requests.md`).
+- ankka-satisfaction: not yet pinned. Spec 001 waits on a `dial-a-ride` model in its catalog and
+  a release on a current ankka (`notes/satisfactory-requests.md`).
 - Nothing depends on it.
 
 ## Read first

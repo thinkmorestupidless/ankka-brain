@@ -14,7 +14,7 @@ members' chains (the hosted product going live, the installations, the downstrea
 | ankka | v0.9.1 | `018-judgments`, 36 of 37 tasks | |
 | ankka-flow | v0.6.0 | version two released (2026-11-24) | none |
 | cloudflow | v0.1.0 (Akka line) | none | none |
-| satisfactory | v0.1.0 | `architecture-diagram` | 0.7.1 snapshot |
+| ankka-satisfaction | v0.1.0 | `architecture-diagram` | 0.7.1 snapshot |
 | ankka-reasoning | 0.1.1 | `002-process-layer`, all seven phases merged to `main` (2026-10-22), release 0.2.0 owed | 0.12.0; ankka-contrib's sink image 0.1.0 (no ankka-flow) |
 | ankka-contrib | v0.1.0 (2026-10-08) | none | 0.11.0 |
 | ankka-predictions | unreleased | `main` only; specs 004 to 006 drafted (2026-10-22) | not yet pinned |
@@ -24,7 +24,7 @@ requests. Refresh the rows above when touched.
 
 ## Chains: what waits on what
 
-**Getting satisfactory back on releases**
+**Getting ankka-satisfaction back on releases**
 1. Repin `V.ankka` to v0.9.1 or later. Verified 2026-09-30: commit 0c2abd6 reached main by squash as PR #27 and is in v0.8.0 onward.
 2. Repin the docs tool to `ankka@main` or a tag instead of the `shared-docs-tool` branch, which is not an ancestor of main.
 3. Run tier 5 (T070) against a local kind ankka, then decide whether satisfactory deploys on a hosted installation.

@@ -1,4 +1,8 @@
-# satisfactory
+# ankka-satisfaction
+
+The repository is `ankka-satisfaction`; the product it holds is `satisfactory`, and its artifacts,
+images, configuration prefix and documentation host keep that name. This brain names the repository
+when it means the repository and the product when it means the product.
 
 ## One-liner
 Constraint solving as a service, built on Timefold Solver and deployed as ankka services. Submit

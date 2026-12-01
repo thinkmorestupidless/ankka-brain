@@ -7,8 +7,8 @@ involve a private repo are in `ankka-brain-private/reuse-map.md`.
 
 | Asset | Source of truth | Used by | Mechanism |
 |---|---|---|---|
-| Docs tool `ankka-docs` | `ankka/tools/docs` | ankka, ankka-flow, satisfactory, ankka-reasoning | git dependency in each `tools/docs/pyproject.toml` |
-| Claude Code marketplace | `thinkmorestupidless/ankka-marketplace` | ankka, ankka-flow, satisfactory, ankka-reasoning | each release job replaces only `plugins/<project>/` |
+| Docs tool `ankka-docs` | `ankka/tools/docs` | ankka, ankka-flow, ankka-satisfaction, ankka-reasoning | git dependency in each `tools/docs/pyproject.toml` |
+| Claude Code marketplace | `thinkmorestupidless/ankka-marketplace` | ankka, ankka-flow, ankka-satisfaction, ankka-reasoning | each release job replaces only `plugins/<project>/` |
 | `.scalafmt.conf` | `ankka/.scalafmt.conf` | every JVM repo | copied by hand |
 | `.githooks/pre-commit` | ankka | every JVM repo | copied by hand |
 | Pekko version line | `ankka/project/Dependencies.scala` | cloudflow, ankka-flow | mirrored by hand |
@@ -17,7 +17,7 @@ involve a private repo are in `ankka-brain-private/reuse-map.md`.
 | Kustomize components plus symlinked resources | ankka | ankka-flow | copied pattern |
 | Cloudflow pieces (blueprint verification, JSON contracts, commit-after-write, reset, topic creation, client-id naming) | cloudflow, Lightbend headers kept | ankka-flow | copied with tests, listed in `NOTICE` |
 | Graph sink rules and the delta contract `ankka.graph-delta.v1` | ankka | ankka-contrib (store), ankka-reasoning (producer), ankka-flow (merge sink) | library dependency; contract by name |
-| Release workflow shape (tag only, dynver, Central Portal bundle) | ankka `.github/workflows/release.yml` | satisfactory, ankka-reasoning, ankka-contrib | copied and trimmed |
+| Release workflow shape (tag only, dynver, Central Portal bundle) | ankka `.github/workflows/release.yml` | ankka-satisfaction, ankka-reasoning, ankka-contrib | copied and trimmed |
 
 ## Candidates: should be shared, currently is not
 
@@ -25,7 +25,7 @@ involve a private repo are in `ankka-brain-private/reuse-map.md`.
 |---|---|---|---|
 | spec-kit constitution | unfilled template in most repos; plans use ankka's CLAUDE.md principles | one `constitution.md` here, referenced by each `.specify/memory/` | low |
 | `.scalafmt.conf`, pre-commit hook, Justfile skeleton | copied per repo | a template repo or a `just init` recipe in ankka.g8 | low |
-| The "ankka requests" list | satisfactory and ankka-reasoning `notes/ankka-requests.md`, ankka-flow research | `roadmap.md` here, then ankka specs | done here; specs pending |
+| The "ankka requests" list | ankka-satisfaction and ankka-reasoning `notes/ankka-requests.md`, ankka-flow research | `roadmap.md` here, then ankka specs | done here; specs pending |
 | The parent-directory `CLAUDE.md` | `workspace/CLAUDE.md` here, copied by hand | an install recipe | low |
 
 ## Deliberately not shared

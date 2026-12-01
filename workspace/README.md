@@ -13,7 +13,7 @@ git clone git@github.com:thinkmorestupidless/ankka-brain.git
 cp ankka-brain/workspace/CLAUDE.md CLAUDE.md
 ```
 
-Then clone the family repos beside it: `ankka`, `ankka-flow`, `cloudflow`, `satisfactory`,
+Then clone the family repos beside it: `ankka`, `ankka-flow`, `cloudflow`, `ankka-satisfaction`,
 `ankka-reasoning`, `ankka-contrib`. The file's imports are relative to its own location, so the
 directory name of the brain must stay `ankka-brain`.
 
