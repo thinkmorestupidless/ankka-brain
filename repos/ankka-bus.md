@@ -8,8 +8,10 @@ each answer is a promise (a pickup window and a latest arrival) that no later pl
 ## Why it exists
 It demonstrates ankka and satisfactory together on a problem anyone understands: rural buses. ankka
 holds the trips, the promises and the durable planning rounds; satisfactory finds each plan. It is
-the first public consumer of satisfactory and the reason for ankka-satisfaction's third model, `dial-a-ride`. It runs simulated days over a real area (Lanchester and the
-villages around it) and sets them beside the published timetable, measure by measure, including
+the first public consumer of satisfactory and the reason for ankka-satisfaction's third model, `dial-a-ride`. Its subject is one real route,
+Go North East's service 6 from Lanchester to Newcastle: demand-shaped buses cover the rural end to a
+hub at Stanley, the route runs on to its timetable, and a trip beyond the hub is promised its
+connection. Simulated days are set beside service 6 as timetabled, measure by measure, including
 where the timetable wins.
 
 ## Status
@@ -32,8 +34,8 @@ where the timetable wins.
 - Nothing depends on it.
 
 ## Read first
-- `specs/001-demand-shaped-bus/spec.md`: the seven stories and their requirements
-- `features/` and `GLOSSARY.md`: the 45 scenarios and their words
+- `specs/001-demand-shaped-bus/spec.md`: the eight stories and their requirements
+- `features/` and `GLOSSARY.md`: the 70 scenarios and their words
 - `CLAUDE.md`: the principles a plan checks against
 - `notes/satisfactory-requests.md`: what it asks of satisfactory, in the order it blocks
 - `notes/roadmap.md`: what comes after, including transport planned together with appointments
@@ -45,11 +47,14 @@ where the timetable wins.
 - No docs site and no marketplace plugin.
 
 ## Open questions
-- 2026-12-01: whether the comparison names the real operator whose timetable it uses.
+- 2026-12-01: what the trunk runs to: service 6's own times from Stanley, or the demonstration's.
+- 2026-12-01: demand is drawn from an assumed profile (few ride the whole route); Trevor is asking
+  the operator for boarding numbers, which would replace it with a measured one.
 - 2026-12-01: sign-in for every passenger, or an open passenger on a demonstration installation.
 - 2026-12-01: whether the follow-on demonstration (patient transport planned with appointments)
   lives here or in its own repository.
 - 2026-12-01: the `ankka` CLI on the laptop is 0.18.0 and the template pinned that; ankka is at 0.19.0.
 
 ## Recent moves
+- 2026-12-01: spec 001 rewritten around service 6 staged at Stanley, with promised connections.
 - 2026-12-01: created from `ankka init bus` at 0.18.0, with spec-kit and spec 001.
