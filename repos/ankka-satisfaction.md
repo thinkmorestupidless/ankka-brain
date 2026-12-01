@@ -78,6 +78,7 @@ applied to Akka.
 - 2026-09-30: `spec.md` still says `Status: Draft` although implemented.
 
 ## Recent moves
+- 2026-12-01: PR #6 merged (`2893b69`): spec-kit's bdd, review and design-build extensions, the PR template and the commit-msg hook. PR #7 open: `V.ankka` to 0.18.0 and the docs tool to the `v0.18.0` tag, every suite passing; ankka's own SSE heartbeat is set behind satisfactory's. Spec 002, a `dial-a-ride` model for ankka-bus, is written on local branch `002-dial-a-ride` (unpushed).
 - 2026-09-29: `v0.1.0` tagged. PR #3: solver picks its control channel by presence of `ankka.tls.service-directory`. Branch `architecture-diagram` two commits ahead: hand-drawn SVG architecture diagram, README trimmed.
 - 2026-09-28: feature 001 implemented and merged (PR #1); docs site, llms.txt and four skills (PR #2); repinned to ankka snapshot for cert-auth databases and mutual TLS; tier 5 run on a local kind ankka built from ankka HEAD.
 - 2026-09-26: design documents and first feature spec.

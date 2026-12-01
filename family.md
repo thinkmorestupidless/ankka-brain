@@ -45,7 +45,7 @@ one owned by another company. Their names, pins and status are in the private br
 
 | Consumer | Consumes from | What | Pinned at | Mechanism |
 |---|---|---|---|---|
-| ankka-satisfaction | ankka | `ankka-{sdk,runtime,http,agent,testkit}` | 0.7.1+28 local snapshot | `V.ankka` in project/Dependencies.scala; waits for feature 014, which v0.8.0 already carries |
+| ankka-satisfaction | ankka | `ankka-{sdk,runtime,http,agent,testkit}` | 0.7.1+28 local snapshot on `main`; 0.18.0 in PR #7 (2026-12-01) | `V.ankka` in project/Dependencies.scala |
 | ankka-satisfaction | ankka | docs tool `ankka-docs` | branch `shared-docs-tool` | git dependency in tools/docs/pyproject.toml |
 | ankka-flow | ankka | docs tool `ankka-docs` | tag `v0.18.0` | git dependency in tools/docs/pyproject.toml |
 | ankka-reasoning | ankka | docs tool `ankka-docs` | branch `main` | git dependency in tools/docs/pyproject.toml |
