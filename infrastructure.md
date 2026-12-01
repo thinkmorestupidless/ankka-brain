@@ -26,7 +26,7 @@ Kubernetes and Terraform secret names) is installation-specific and lives in
 | Where | What | Written by |
 |---|---|---|
 | `ghcr.io/thinkmorestupidless/*` | public images: ankka-operator, ankka-controlplane, ankka-sidecar, ankka-console, sample-shopping-cart, ankka-reasoning, ankka-graph-sink-neo4j, ankka-flow-sidecar, ankka-flow-operator, ankka-flow samples, cloudflow-operator | each repo's release job via `GITHUB_TOKEN`. A new package is private until made public by hand once |
-| Maven Central `com.thinkmorestupidless` | ankka-{core,sdk,runtime,http,agent,testkit,controlplane-api}_3; satisfactory-{protocol,model-spi,client}, ankka-satisfactory; ankka-reasoning-{graph,belief,market}_3; ankka-contrib-neo4j-graph-store_3 | ankka, satisfactory, ankka-reasoning, ankka-contrib |
+| Maven Central `com.thinkmorestupidless` | ankka-{core,sdk,runtime,http,agent,testkit,controlplane-api}_3; satisfactory-{protocol,model-spi,client}, ankka-satisfactory (none published as of 2026-12-01; the release workflow is ankka-satisfaction PR #8); ankka-reasoning-{graph,belief,market}_3; ankka-contrib-neo4j-graph-store_3 | ankka, satisfactory, ankka-reasoning, ankka-contrib |
 | GitHub Packages `maven.pkg.github.com/thinkmorestupidless/cloudflow` | `com.lightbend.cloudflow` 0.1.0 only | cloudflow |
 | PyPI | `ankka`, `ankka-flow` | ankka, ankka-flow |
 | npm | `ankka`, `ankka-console` | ankka |
