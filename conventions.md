@@ -62,8 +62,18 @@ Rules that go with the table:
   `/speckit-clarify`, `/speckit-plan`, `/speckit-tasks`, `/speckit-analyze`, `/speckit-implement`,
   `/speckit-review`); run one alone, then `/speckit-design --from <stage>` or `/speckit-build` picks
   up from what the tree holds.
-- Nothing is committed to `main`, tagged, published or deployed by an agent at any step, and Trevor
-  approves and merges every PR; `main` is branch-protected everywhere.
+- Nothing is committed to `main`, tagged, published or deployed by an agent at any step; `main` is
+  branch-protected everywhere. How a PR reaches `main` is the repository's merge policy
+  (`.specify/merge-policy.json` on `main`; ankka spec 069):
+  - **`reviewed`**, and any repository that states nothing: Trevor approves and merges every PR.
+  - **`gated`**: Trevor signs off the design at the end of `/speckit-design`, and the build asks
+    GitHub to merge a PR whose checks and gate are green, never bypassing a rule. Trevor reads the
+    merge reports afterwards (`gh pr list --state merged --label gated-merge`), and reads, marks read
+    (`read-by-a-person`) and merges what the gate held: a change to a protected path or the
+    settings, a design changed since its sign-off, a finding not fixed.
+  A repository turns `gated` only when its `main` says so. ankka does from the merge of spec 069;
+  every other family repository has design-build 0.2.0 on a draft PR and stays `reviewed`
+  (2026-12-02).
 
 ## Build and test (JVM repos)
 - Scala 3.9.0, JDK 21, sbt 1.12.15, munit, testcontainers. Docker required for tests.
