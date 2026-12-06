@@ -33,6 +33,7 @@ its content, its values or its status.
 | ankka-papercast | an ankka application, a demonstration | a podcast of the scientific literature, built on camera in the first long-form video; `main` is the recording's starting point |
 | ankka-predictions | two libraries on ankka-core | a prediction market's exchange and markets domains and their components, composed by a private module owned by another company; the first family library whose consumer is outside the family |
 | ankka-bus | an ankka application, a demonstration | a bus service whose routes follow the trips people ask for, planned by satisfactory; the reason for ankka-satisfaction's `dial-a-ride` model |
+| ankka-surface | a layer on ankka's SDK, a library | the representation of what a person last asked for, as an event sourced entity every device renders and steers; a Scala library and a TypeScript device package, composed by products |
 
 The control plane inside `ankka` is itself an ankka application. The operator deliberately is not.
 
@@ -56,6 +57,8 @@ one owned by another company. Their names, pins and status are in the private br
 | ankka-predictions | ankka | `ankka-core` for the domains; the SDK and testkit for the components | 0.18.0 (v0.3.0, 2026-11-19) | `V.ankka` in `project/Dependencies.scala`, Maven Central |
 | ankka-bus | ankka | `ankka-{sdk,runtime,http,testkit}` from the template; the spec-kit extensions | 0.18.0 | `ankkaVersion` in build.sbt and `runtime` in service.json; Maven Central |
 | ankka-bus | ankka-satisfaction | `satisfactory-client`; a `dial-a-ride` model in its catalog | not yet; the model does not exist | waits on an ankka-satisfaction release on a current ankka |
+| ankka-surface | ankka | `ankka-{sdk,runtime,http}` | 0.16.3 (v0.1.0, 2026-11-28) | `V.ankka` in `project/Dependencies.scala`, Maven Central |
+| ankka-surface | ankka | docs tool `ankka-docs` | tag `v0.18.0` | git dependency in tools/docs/pyproject.toml |
 
 One pin is out of policy today: ankka-satisfaction on a snapshot and a branch. See `roadmap.md`. The
 private members' pins, including the installation tag and the hosted product's version, are in the

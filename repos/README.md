@@ -14,6 +14,7 @@ The private repositories have the same board in `ankka-brain-private/repos/READM
 | [ankka-papercast](ankka-papercast.md) | a podcast of the scientific literature, built on camera for the videos | designing, spec 001 written | unreleased | 0.14.2 | 2026-10-30 | public by decision; private until made public |
 | [ankka-predictions](ankka-predictions.md) | a prediction market's domain as libraries | released; specs 004 to 006 built | v0.3.0 (2026-11-19) | 0.18.0 | 2026-11-19 | public by decision; private until the consumer's pages are out |
 | [ankka-bus](ankka-bus.md) | a bus service shaped by the trips people ask for; demonstrates ankka with satisfactory | designing, spec 001 written | unreleased | 0.18.0 | 2026-12-01 | public by decision; private until made public |
+| [ankka-surface](ankka-surface.md) | what a person last asked for, held on the server for every device; a library and a device package | released | v0.1.0 (2026-11-28) | 0.16.3 | 2026-11-28 | public |
 
 Status as of 2026-10-10 for ankka-contrib; the other rows are as of the date in their last
 column and are known to be behind.

@@ -19,6 +19,7 @@ The repos keep their own logs, and those stay authoritative for anything inside 
 | ankka-papercast | `specs/NNN-name/research.md`, once the plan is written |
 | ankka-predictions | `docs/decisions.md` (D1, D2), and `notes/` for what it asks of ankka, ankka-reasoning and its consumer |
 | ankka-bus | `specs/NNN-name/research.md`, once the plan is written; `notes/` for what it asks of ankka-satisfaction |
+| ankka-surface | `DECISIONS.md` (0001, 0002) |
 
 The private repos' logs are listed in the private brain.
 
