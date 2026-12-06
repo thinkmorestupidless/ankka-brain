@@ -132,12 +132,20 @@ Rules that go with the table:
 - **A vulnerability is reported through GitHub's private vulnerability reporting**, turned on for
   every family source repository on 2026-12-06 and to be turned on for each new public one. The
   repositories produced from ankka by subtree push send their reports to ankka.
-- **`main` requires signed commits where it is protected (2026-12-06): ankka and ankka-flow.** A
-  squash merge is signed by GitHub, so nothing changes for a pull request; a contributor's own
-  commits need no signature, only the sign-off. The repositories produced from ankka are left
-  without the rule, because the release workflow pushes unsigned commits to them. The other source
-  repositories have no branch protection on their default branch as of this date, so the rule is
-  not on there.
+- **`main` is protected and requires signed commits on every source repository (2026-12-06)**:
+  ankka, ankka-flow, ankka-satisfaction, ankka-reasoning, ankka-contrib, ankka-predictions,
+  ankka-surface, speckit-bdd, voice and voice-website. The eight after ankka-flow had no protection
+  before this date; each now takes changes by pull request only (no approval count), administrators
+  included, with no force push and no deletion, and requires the checks its pull requests always
+  report, on a head up to date with `main`: `build` and `features` (ankka-reasoning,
+  ankka-predictions), `build` (ankka-contrib), `scala`, `device` and `commits` (ankka-surface),
+  `service`, `web` and `features` (voice), `preset` (speckit-bdd). ankka-satisfaction and
+  voice-website have no check that runs on every pull request, so none is required there. A check
+  from a path-filtered workflow or with a matrix value in its name is never required: the first
+  would hold a pull request that does not run it, the second breaks when the matrix moves.
+  A squash merge is signed by GitHub, so a pull request needs nothing; a contributor's own commits
+  need no signature, only the sign-off. cloudflow and the repositories produced from ankka are left
+  without the rule: the release workflow pushes unsigned commits to the latter.
 
 ## CI
 - GitHub Actions on `ubuntu-24.04`, Node 24 actions. Path-filtered jobs (dorny/paths-filter)

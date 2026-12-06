@@ -52,7 +52,6 @@ extracted after its first consumer carries that consumer's assumptions (`DECISIO
 
 ## Open questions
 - 2026-12-06: pins ankka 0.16.3 while the family's other libraries are on 0.18.0.
-- 2026-12-06: `main` has no branch protection.
 
 ## Recent moves
 - 2026-11-28: `v0.1.0`, the first release: the library, the device package and the plugin.
