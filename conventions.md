@@ -132,9 +132,10 @@ Rules that go with the table:
 - **A vulnerability is reported through GitHub's private vulnerability reporting**, turned on for
   every family source repository on 2026-12-06 and to be turned on for each new public one. The
   repositories produced from ankka by subtree push send their reports to ankka.
-- **`main` is protected and requires signed commits on every source repository (2026-12-06)**:
+- **`main` is protected on every source repository (2026-12-06)**:
   ankka, ankka-flow, ankka-satisfaction, ankka-reasoning, ankka-contrib, ankka-predictions,
-  ankka-surface, speckit-bdd, voice and voice-website. The eight after ankka-flow had no protection
+  ankka-surface, speckit-bdd, voice, voice-website and the `.github` repository (pull requests only,
+  no check). The eight after ankka-flow had no protection
   before this date; each now takes changes by pull request only (no approval count), administrators
   included, with no force push and no deletion, and requires the checks its pull requests always
   report, on a head up to date with `main`: `build` and `features` (ankka-reasoning,
@@ -143,9 +144,13 @@ Rules that go with the table:
   voice-website have no check that runs on every pull request, so none is required there. A check
   from a path-filtered workflow or with a matrix value in its name is never required: the first
   would hold a pull request that does not run it, the second breaks when the matrix moves.
-  A squash merge is signed by GitHub, so a pull request needs nothing; a contributor's own commits
-  need no signature, only the sign-off. cloudflow and the repositories produced from ankka are left
-  without the rule: the release workflow pushes unsigned commits to the latter.
+  cloudflow and the repositories produced from ankka are not protected: the release workflow
+  pushes to the latter.
+- **Signed commits are not required anywhere (2026-12-06).** The rule was turned on for a few
+  hours and off again: with it, GitHub held a pull request whose commits were unsigned, so a bot's
+  or a contributor's pull request could not be squash-merged by anyone but its author, against the
+  sign-off-only promise of `CONTRIBUTING.md` and the dependency flow. Do not turn it back on
+  without settling those two first. The place a signature would matter is the release tag.
 
 ## CI
 - GitHub Actions on `ubuntu-24.04`, Node 24 actions. Path-filtered jobs (dorny/paths-filter)
