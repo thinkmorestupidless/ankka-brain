@@ -5,7 +5,7 @@ The private repositories have the same board in `ankka-brain-private/repos/READM
 
 | Repo | Role | Stage | Release | Pins ankka at | Last touched | Visibility |
 |---|---|---|---|---|---|---|
-| [ankka](ankka.md) | the platform | released, active daily | v0.19.0 (2026-11-29) | n/a | 2026-11-29 | public |
+| [ankka](ankka.md) | the platform | released, active daily | v0.20.1 (2026-12-06) | n/a | 2026-12-06 | public |
 | [ankka-flow](ankka-flow.md) | streaming pipelines of engine streamlets (Pekko Streams, Flink) | released; version two (feature 009) released | v0.6.0 (2026-11-24) | none (runs beside) | 2026-11-24 | public |
 | [cloudflow](cloudflow.md) | Cloudflow fork | maintenance, frozen | v0.1.0 (Akka line) | none | 2026-09-20 | public |
 | [ankka-satisfaction](ankka-satisfaction.md) | constraint solving on ankka (product `satisfactory`) | released | v0.2.0 (2026-12-02) | 0.18.0 | 2026-12-02 | public |
