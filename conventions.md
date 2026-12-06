@@ -118,6 +118,21 @@ Rules that go with the table:
   ankka's templates (`ankka init`, `sbt new thinkmorestupidless/ankka.g8`), not only the family's
   own repositories.
 
+## Common policies
+- **The policies people outside read are kept once, in `thinkmorestupidless/.github`
+  (2026-12-06).** `SECURITY.md`, `CONTRIBUTING.md` and the bug and feature issue forms there are
+  shown by GitHub on every public repository of the account that has no file of the same name. A
+  repository carries its own only where its scope or commands differ (ankka does, for both); a
+  copy that says the same thing is a second copy to keep in step. The account's unrelated public
+  repositories see the files too, so each opens by naming the repositories it covers: a new public
+  family repository is added to that list in the `.github` repository's `README.md`.
+- **Contributions are taken under the Developer Certificate of Origin 1.1, not a contributor
+  licence agreement (2026-12-06).** Every commit in an outside pull request carries
+  `Signed-off-by` (`git commit -s`). Nothing checks it yet: a person does, until a check exists.
+- **A vulnerability is reported through GitHub's private vulnerability reporting**, turned on for
+  every family source repository on 2026-12-06 and to be turned on for each new public one. The
+  repositories produced from ankka by subtree push send their reports to ankka.
+
 ## CI
 - GitHub Actions on `ubuntu-24.04`, Node 24 actions. Path-filtered jobs (dorny/paths-filter)
   gate what runs; extend the filter when a job reads a new part of the tree. A filter names

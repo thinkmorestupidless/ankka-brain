@@ -28,6 +28,10 @@ Owned by the family but produced from `ankka` by subtree push on release; never 
 | `thinkmorestupidless/ankka-marketplace` | `ankka/marketplace`, plus `plugins/<project>/` pushed by ankka-satisfaction, ankka-flow and ankka-reasoning releases |
 | `thinkmorestupidless/homebrew-tap` | `ankka/homebrew` |
 
+Edited directly, by pull request: `thinkmorestupidless/.github`, the security policy, contributing
+page and issue forms GitHub shows on every public repository of the account without its own
+(`../conventions.md`, Common policies).
+
 ## Stage legend
 - **designing**: docs and specs only, nothing runs
 - **building**: code exists, no release
