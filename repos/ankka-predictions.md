@@ -22,7 +22,7 @@ repo's `docs/decisions.md` D1 and D2 say why.
   pages that restate the consuming module's contracts are out of the tree
 
 ## Where it lives
-- Repo: github.com/thinkmorestupidless/ankka-predictions
+- Repo: github.com/eitheror-io/ankka-predictions (moved 2026-12-17 from `thinkmorestupidless/ankka-predictions`, which redirects)
 - Local: ~/Documents/projects/thinkmorestupidless/ankka-predictions
 - Publishes: on a `v*` tag, `exchange-domain`, `exchange-components`,
   `markets-domain`, `markets-components` to Maven Central under `com.thinkmorestupidless`
